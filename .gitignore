@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器与缓存
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
